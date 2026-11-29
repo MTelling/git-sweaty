@@ -8721,5 +8721,18 @@
     "start_date_local": "2026-11-21T11:20:59Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 8229.8,
+    "elevation_gain": 29.0,
+    "id": "21167113763",
+    "moving_time": 929.0,
+    "name": "Zwift - Crit Cross in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T15:32:24Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

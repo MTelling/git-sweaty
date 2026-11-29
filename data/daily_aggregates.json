@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:04:57.606742+00:00",
+  "generated_at": "2026-11-29T22:05:29.498650+00:00",
   "years": {
     "2023": {
       "MountainBikeRide": {
@@ -5652,6 +5652,15 @@
           "distance": 26471.6,
           "elevation_gain": 158.0,
           "moving_time": 3038.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21167113763"
+          ],
+          "count": 1,
+          "distance": 8229.8,
+          "elevation_gain": 29.0,
+          "moving_time": 929.0
         }
       },
       "WeightTraining": {
