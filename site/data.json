@@ -6074,6 +6074,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21322622083",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 18,
+      "name": "Zwift - 4 x 4 Min Lightning Laps in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21344668682",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11746,6 +11755,15 @@
           "distance": 8229.8,
           "elevation_gain": 29.0,
           "moving_time": 929.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21344668682"
+          ],
+          "count": 1,
+          "distance": 18470.7,
+          "elevation_gain": 18.0,
+          "moving_time": 1849.0
         }
       },
       "WeightTraining": {
@@ -12105,7 +12123,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:31:03.371697+00:00",
+  "generated_at": "2026-12-15T11:55:56.453670+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/125315824",
   "repo": "MTelling/git-sweaty",
