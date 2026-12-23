@@ -6083,6 +6083,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21344668682",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 12,
+      "name": "Zwift - Jungle Circuit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21442337473",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11764,6 +11773,15 @@
           "distance": 18470.7,
           "elevation_gain": 18.0,
           "moving_time": 1849.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21442337473"
+          ],
+          "count": 1,
+          "distance": 14055.0,
+          "elevation_gain": 102.0,
+          "moving_time": 1948.0
         }
       },
       "WeightTraining": {
@@ -12123,7 +12141,7 @@
       }
     }
   },
-  "generated_at": "2026-12-22T20:44:44.206999+00:00",
+  "generated_at": "2026-12-23T20:30:54.895528+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/125315824",
   "repo": "MTelling/git-sweaty",
