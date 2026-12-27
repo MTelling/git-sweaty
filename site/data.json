@@ -6101,6 +6101,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21470538375",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 10,
+      "name": "Zwift - The Cafe Ride",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21482653757",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11791,6 +11800,15 @@
           "distance": 14055.0,
           "elevation_gain": 102.0,
           "moving_time": 1948.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21482653757"
+          ],
+          "count": 1,
+          "distance": 16631.2,
+          "elevation_gain": 180.0,
+          "moving_time": 2054.0
         }
       },
       "WeightTraining": {
@@ -12159,7 +12177,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:20:16.846533+00:00",
+  "generated_at": "2026-12-27T19:32:00.968563+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/125315824",
   "repo": "MTelling/git-sweaty",

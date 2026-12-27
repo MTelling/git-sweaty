@@ -8812,5 +8812,18 @@
     "start_date_local": "2026-12-26T09:47:36Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 16631.2,
+    "elevation_gain": 180.0,
+    "id": "21482653757",
+    "moving_time": 2054.0,
+    "name": "Zwift - The Cafe Ride",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T10:50:12Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
