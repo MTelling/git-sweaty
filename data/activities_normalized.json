@@ -8825,5 +8825,18 @@
     "start_date_local": "2026-12-27T10:50:12Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 30523.2,
+    "elevation_gain": 388.0,
+    "id": "21511753180",
+    "moving_time": 4001.0,
+    "name": "Zwift - Simon Heimdal's Meetup on Downtown Titans in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-29T16:21:03Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
